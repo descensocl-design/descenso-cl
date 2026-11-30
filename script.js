@@ -409,7 +409,21 @@ async function loadPosts() {
       );
     }
 
-    state.posts = data
+    // El reportaje de Lanco tiene página propia fuera del catálogo generado.
+    const lancoUrl = '/noticias/lanco-tour-dh-cup-2026.html';
+    const timeline = data.filter(post => post?.permalink !== lancoUrl);
+    if (Date.now() < Date.parse('2026-12-07T00:00:00-03:00')) {
+      timeline.push({
+        title: 'Lanco vuelve al downhill',
+        date: '2026-11-18',
+        category: 'Downhill',
+        excerpt: 'Carlo Cruz y la comunidad que construye las pistas para la final del Tour DH Cup Los Ríos.',
+        image: location.origin + '/api/editorial-image?id=lanco-tour-dh-cup-2026&slot=6',
+        permalink: lancoUrl
+      });
+    }
+
+    state.posts = timeline
       .filter(post =>
         post &&
         typeof post.title === 'string' &&
