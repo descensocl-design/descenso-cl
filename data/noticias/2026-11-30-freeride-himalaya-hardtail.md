@@ -2,7 +2,7 @@
 title: "Freeride en el Himalaya: una hardtail frente a Banana Wall"
 date: "2026-11-30"
 category: "Freeride"
-excerpt: "Diez fotos y una portada para recorrer Wakha con Marcin Matuszny y la fotógrafa Aleksandra Hejduk. Tómate tres minutos y busca tu línea."
+excerpt: "Una galería de freeride para recorrer Wakha con Marcin Matuszny y la fotógrafa Aleksandra Hejduk. Tómate tres minutos y busca tu línea."
 image: "https://ep1.pinkbike.org/p5pb30530795/p5pb30530795.jpg"
 images: ["https://ep1.pinkbike.org/p5pb30530735/p5pb30530735.jpg", "https://ep1.pinkbike.org/p5pb30530762/p5pb30530762.jpg", "https://ep1.pinkbike.org/p5pb30530663/p5pb30530663.jpg", "https://ep1.pinkbike.org/p5pb30530668/p5pb30530668.jpg", "https://ep1.pinkbike.org/p5pb30530696/p5pb30530696.jpg", "https://ep1.pinkbike.org/p5pb30530758/p5pb30530758.jpg", "https://ep1.pinkbike.org/p5pb30542566/p5pb30542566.jpg", "https://ep1.pinkbike.org/p5pb30542568/p5pb30542568.jpg", "https://ep1.pinkbike.org/p5pb30530793/p5pb30530793.jpg", "https://ep1.pinkbike.org/p5pb30530794/p5pb30530794.jpg"]
 image_approved: false

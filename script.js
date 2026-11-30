@@ -89,12 +89,17 @@ function categoryCover(category) {
   return `/assets/portadas/${names.includes(key) ? key : 'mundo'}.svg`;
 }
 
+function postCover(post) {
+  const galleryPhoto = Array.isArray(post.images) ? post.images[0] : '';
+  return safeUrl(post.image, 'image') || safeUrl(galleryPhoto, 'image') || categoryCover(post.category);
+}
+
 function createPostCard(post) {
   const button = el('a', 'post');
   button.href = articleUrl(post);
 
   const thumb = el('div', 'thumb');
-  const image = safeUrl(post.image, 'image') || categoryCover(post.category);
+  const image = postCover(post);
 
   if (image) {
     const img = el('img');
@@ -157,7 +162,7 @@ function openArticle(post) {
     el('div', 'article-date', formatDate(post.date))
   );
 
-  const image = safeUrl(post.image, 'image') || categoryCover(post.category);
+  const image = postCover(post);
 
   if (image) {
     const img = el('img', 'article-cover');

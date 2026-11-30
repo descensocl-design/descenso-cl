@@ -35,6 +35,9 @@ def image_for(post):
     image = safe_https(post.get('image'))
     if image:
         return image
+    photos = post.get('images')
+    if isinstance(photos, list) and photos and safe_https(photos[0]):
+        return photos[0]
     category = str(post.get('category', '')).lower()
     filename = category if category in ('downhill', 'enduro', 'freeride', 'xc') else 'mundo'
     return f'{DOMAIN}/assets/portadas/{filename}.svg'
