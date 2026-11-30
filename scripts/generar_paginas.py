@@ -255,7 +255,7 @@ def build():
 <script type="application/ld+json">{structured}</script></head>
 <body><header class="header"><div class="topline"><span>INDEPENDIENTE · DESDE CHILE PARA EL MUNDO</span><a href="https://contacto.descenso.cl/">CONTACTO ↗</a></div>
 <div class="brandrow"><a class="brand" href="/" aria-label="Descenso.cl — Inicio"><img class="brand-logo" src="/logo-descenso.jpg" alt="DESCENSO.CL"></a><span class="tagline">DOWNHILL / ENDURO / XC / FREERIDE</span></div>
-<nav class="nav" aria-label="Categorías"><a class="navitem" href="/">INICIO</a></nav></header>
+<nav class="nav" aria-label="Categorías"><a class="navitem" href="/">INICIO</a><a class="navitem" href="/radio/" target="descenso_radio">RADIO ↗</a></nav></header>
 <main class="article-page"><a class="back-link" href="/">← VOLVER A NOTICIAS</a><div class="article-tag">{esc(category.upper())}</div>
 <h1>{esc(title)}</h1><div class="article-date">{esc(date)}</div><p class="lede">{esc(excerpt)}</p>
 <figure class="article-figure"><img class="article-cover" src="{esc(image)}" alt="Imagen de la noticia: {esc(title)}" loading="eager" decoding="async"><figcaption>{'DESCENSO.CL' if '/assets/portadas/' in image else esc(str(post.get('image_credit') or ''))}</figcaption></figure>
