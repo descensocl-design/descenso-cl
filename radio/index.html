@@ -2,20 +2,5 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Radio Descenso · Bandas sonoras del MTB</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101012;color:#f2f1ec;font:1rem/1.5 system-ui,sans-serif}main{max-width:680px;margin:auto;padding:clamp(20px,5vw,54px)}img{width:180px}h1{font-size:clamp(40px,9vw,76px);letter-spacing:-.06em;line-height:1;margin:32px 0 10px}p{color:#ccc}label{display:block;font-weight:bold;margin:24px 0 5px}select{width:100%;padding:12px;border:1px solid #777;background:#212124;color:white;font:inherit}iframe{border:0;border-radius:12px;width:100%;height:352px;margin:18px 0}a{color:#fff;text-underline-offset:4px}a:focus-visible,select:focus-visible{outline:3px solid #ff475d}
-</style></head><body><main><img src="/logo-descenso.jpg" alt="Descenso.cl"><h1>Radio Descenso</h1><p>Bandas sonoras del MTB. Elige una película, dale play y deja esta pestaña abierta mientras recorres Descenso.cl.</p>
-<label for="film">Película o edit</label><select id="film">
-<option value="playlist/3QfxUcfcp1AuJSHM037JV1">The Collective · Roam · Seasons</option>
-<option value="playlist/33tTdrojlwU07S1rzUcNMh">New World Disorder 6 · Unchained</option>
-<option value="playlist/6BH3NHII4LaRSVSi1O9QZt">unReal</option>
-<option value="track/5zf7geVoGSwR9KawiLoKIy">Afterlife · Brandon Semenuk (2024)</option></select>
-<iframe id="player" title="Música de The Collective, Roam y Seasons" src="https://open.spotify.com/embed/playlist/3QfxUcfcp1AuJSHM037JV1" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
-<a id="listen" href="https://open.spotify.com/playlist/3QfxUcfcp1AuJSHM037JV1" target="_blank" rel="noopener">Escuchar en Spotify ↗</a></main>
-<script>
-const film = document.getElementById('film');
-film.addEventListener('change', () => {
-  const player = document.getElementById('player');
-  player.title = 'Música de ' + film.selectedOptions[0].text;
-  player.src = 'https://open.spotify.com/embed/' + film.value;
-  document.getElementById('listen').href = 'https://open.spotify.com/' + film.value;
-});
-</script></body></html>
+</style></head><body><main><img src="/logo-descenso.jpg" alt="Descenso.cl"><h1>Radio Descenso</h1><p>Bandas sonoras del MTB. Elige una canción, dale play y deja esta pestaña abierta mientras recorres Descenso.cl.</p>
+<iframe title="Radio Descenso · Selección musical" src="/radio/player.html" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe></main></body></html>
