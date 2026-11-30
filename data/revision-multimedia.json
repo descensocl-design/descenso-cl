@@ -1,12 +1,12 @@
 {
-  "total": 15,
+  "total": 16,
   "pending": 1,
   "articles": [
     {
-      "title": "Haro pide la reorganización en EE.UU. y sigue despachando bicicletas",
-      "source_url": "https://www.pinkbike.com/news/haro-bicycle-corp-files-for-bankruptcy.html",
-      "permalink": "",
-      "photos_registered": 0,
+      "title": "Freeride en el Himalaya: una hardtail frente a Banana Wall",
+      "source_url": "https://www.pinkbike.com/news/photo-story-a-freeride-mission-deep-in-the-indian-himalayas.html",
+      "permalink": "/noticias/2026-11-30-freeride-himalaya-hardtail/",
+      "photos_registered": 10,
       "video_registered": false,
       "video_players": 0,
       "source_media_review": null,
@@ -14,6 +14,17 @@
         "Sin fotografía principal verificada"
       ],
       "status": "pendiente"
+    },
+    {
+      "title": "Haro pide la reorganización en EE.UU. y sigue despachando bicicletas",
+      "source_url": "https://www.pinkbike.com/news/haro-bicycle-corp-files-for-bankruptcy.html",
+      "permalink": "",
+      "photos_registered": 1,
+      "video_registered": false,
+      "video_players": 0,
+      "source_media_review": null,
+      "issues": [],
+      "status": "sin_pendientes_detectados"
     },
     {
       "title": "¿Puede Asa Vermette distinguir tres carcasas de neumático a ciegas?",
