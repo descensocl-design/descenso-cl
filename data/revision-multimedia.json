@@ -1,6 +1,6 @@
 {
   "total": 16,
-  "pending": 1,
+  "pending": 2,
   "articles": [
     {
       "title": "Freeride en el Himalaya: una hardtail frente a Banana Wall",
@@ -19,12 +19,14 @@
       "title": "Haro pide la reorganización en EE.UU. y sigue despachando bicicletas",
       "source_url": "https://www.pinkbike.com/news/haro-bicycle-corp-files-for-bankruptcy.html",
       "permalink": "",
-      "photos_registered": 1,
+      "photos_registered": 0,
       "video_registered": false,
       "video_players": 0,
       "source_media_review": null,
-      "issues": [],
-      "status": "sin_pendientes_detectados"
+      "issues": [
+        "Sin fotografía principal verificada"
+      ],
+      "status": "pendiente"
     },
     {
       "title": "¿Puede Asa Vermette distinguir tres carcasas de neumático a ciegas?",
