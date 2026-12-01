@@ -1,7 +1,18 @@
 {
-  "total": 15,
+  "total": 16,
   "pending": 1,
   "articles": [
+    {
+      "title": "Los 30 destinos de mountain bike más visitados de Canadá y Estados Unidos en 2026",
+      "source_url": "https://www.pinkbike.com/news/the-30-mountain-bike-towns-riders-travelled-to-most-in-2026.html",
+      "permalink": "/noticias/2026-12-01-destinos-mtb-norteamerica-2026/",
+      "photos_registered": 1,
+      "video_registered": false,
+      "video_players": 0,
+      "source_media_review": null,
+      "issues": [],
+      "status": "sin_pendientes_detectados"
+    },
     {
       "title": "Freeride en el Himalaya: una hardtail frente a Banana Wall",
       "source_url": "https://www.pinkbike.com/news/photo-story-a-freeride-mission-deep-in-the-indian-himalayas.html",
